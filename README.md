@@ -87,22 +87,13 @@ PokerGame/
 
 ---
 
-## 🖼️ 程式截圖
+截圖
+<img width="748" height="464" alt="螢幕擷取畫面 2026-05-06 224530" src="https://github.com/user-attachments/assets/2411ae8f-2e51-44c2-b2f0-401bc6959fc4" />
+<img width="757" height="460" alt="螢幕擷取畫面 2026-05-06 224519" src="https://github.com/user-attachments/assets/90ef289a-7056-4d7f-b901-3ebee72ddccf" />
+<img width="739" height="456" alt="螢幕擷取畫面 2026-05-06 224552" src="https://github.com/user-attachments/assets/6ccbb9c8-51cd-4d2a-bc7f-04fe6c27965e" />
 
-> 請將 `screenshots/` 資料夾建立後放入以下截圖：
 
-| 畫面 | 說明 |
-|------|------|
-| `screenshots/start.png`     | 啟動畫面，五張背面牌 |
-| `screenshots/deal.png`      | 押注後發牌結果      |
-| `screenshots/hold.png`      | 點擊保留 (HOLD) 標記 |
-| `screenshots/result.png`    | 換牌後牌型結算畫面   |
 
-範例：
-
-```markdown
-![啟動畫面](screenshots/start.png)
-![中獎畫面](screenshots/result.png)
 ```
 
 ---
@@ -116,6 +107,3 @@ PokerGame/
 
 ---
 
-## 📝 授權
-
-本專案為大葉大學「視窗程式設計 (II)」課程作業，僅供教學用途。
